@@ -1,0 +1,135 @@
+{
+ "licitacoes": {
+  "pagina": "https://portaldatransparencia.gov.br/licitacoes/consulta",
+  "endpoint": "https://portaldatransparencia.gov.br/licitacoes/consulta/resultado",
+  "params": {
+   "paginacaoSimples": "true",
+   "tamanhoPagina": "10",
+   "offset": "0",
+   "direcaoOrdenacao": "desc",
+   "colunaOrdenacao": "dataResultadoCompra",
+   "de": "01/01/2024",
+   "ate": "05/04/2024",
+   "colunasSelecionadas": "detalhar,dataResultadoCompra,dataAbertura,orgaoSuperior,orgaoEntidadeVinculada,unidadeGestora,situacao,modalidade,instrumentoLegal,numeroLicitacao,objeto",
+   "_": "1784935316757"
+  }
+ },
+ "contratos": {
+  "pagina": "https://portaldatransparencia.gov.br/contratos/consulta",
+  "endpoint": "https://portaldatransparencia.gov.br/contratos/consulta/resultado",
+  "params": {
+   "paginacaoSimples": "true",
+   "tamanhoPagina": "10",
+   "offset": "0",
+   "direcaoOrdenacao": "desc",
+   "colunaOrdenacao": "dataFimVigencia",
+   "assinaturaDe": "01/01/2026",
+   "assinaturaAte": "24/07/2026",
+   "colunasSelecionadas": "linkDetalhamento,dataAssinatura,dataPublicacaoDOU,dataInicioVigencia,dataFimVigencia,orgaoSuperior,orgaoEntidadeVinculada,unidadeGestora,formaContratacao,grupoObjetoContratacao,numeroContrato,nomeFornecedor,cpfCnpjFornecedor,situacao,valorContratado",
+   "_": "1784935324014"
+  }
+ },
+ "convenios": {
+  "pagina": "https://portaldatransparencia.gov.br/convenios/consulta",
+  "endpoint": "https://portaldatransparencia.gov.br/convenios/consulta/resultado",
+  "params": {
+   "paginacaoSimples": "true",
+   "tamanhoPagina": "10",
+   "offset": "0",
+   "direcaoOrdenacao": "desc",
+   "colunaOrdenacao": "orgao",
+   "periodoLiberacaoRecursosDe": "01/07/2026",
+   "periodoLiberacaoRecursosAte": "31/07/2026",
+   "colunasSelecionadas": "linkDetalhamento,numeroConvenio,uf,municipioConvenente,situacao,tipoTransferencia,objetivo,orgaoSuperior,orgao,concedente,convenente,dataInicioVigencia,dataFimVigencia,dataPublicacao,valorLiberado,valorCelebrado",
+   "_": "1784935331247"
+  }
+ },
+ "cartoes": {
+  "pagina": "https://portaldatransparencia.gov.br/cartoes/consulta",
+  "endpoint": "https://portaldatransparencia.gov.br/cartoes/consulta/resultado",
+  "params": {
+   "paginacaoSimples": "true",
+   "tamanhoPagina": "10",
+   "offset": "0",
+   "direcaoOrdenacao": "desc",
+   "colunaOrdenacao": "mesExtrato",
+   "de": "01/01/2026",
+   "ate": "31/07/2026",
+   "colunasSelecionadas": "linkDetalhamento,tipoCartao,orgaoSuperior,orgaoVinculado,cpf,portador,codigoFavorecido,nomeFavorecido,valorTotal",
+   "_": "1784935338464"
+  }
+ },
+ "viagens": {
+  "pagina": "https://portaldatransparencia.gov.br/viagens/consulta",
+  "endpoint": "https://portaldatransparencia.gov.br/viagens/consulta/resultado",
+  "params": {
+   "paginacaoSimples": "true",
+   "tamanhoPagina": "10",
+   "offset": "0",
+   "direcaoOrdenacao": "desc",
+   "colunaOrdenacao": "de",
+   "de": "01/01/2026",
+   "ate": "24/07/2026",
+   "colunasSelecionadas": "id,pcdp,numPcdp,situacao,orgaoSuperior,orgao,tipo,cpf,nome,de,ate,destinos,valorTotal,viagemUrgente",
+   "_": "1784935352824"
+  }
+ },
+ "beneficios": {
+  "pagina": "https://portaldatransparencia.gov.br/beneficios/consulta",
+  "endpoint": "https://portaldatransparencia.gov.br/beneficios/consulta/resultado",
+  "params": {
+   "paginacaoSimples": "true",
+   "tamanhoPagina": "10",
+   "offset": "0",
+   "direcaoOrdenacao": "desc",
+   "colunaOrdenacao": "mesAno",
+   "de": "01/01/2026",
+   "ate": "31/12/2026",
+   "colunasSelecionadas": "linkDetalhamento,linguagemCidada,mesAno,valor",
+   "_": "1784935360011"
+  }
+ },
+ "emendas": {
+  "pagina": "https://portaldatransparencia.gov.br/emendas/consulta",
+  "endpoint": "https://portaldatransparencia.gov.br/emendas/consulta/resultado",
+  "params": {
+   "paginacaoSimples": "true",
+   "tamanhoPagina": "10",
+   "offset": "0",
+   "direcaoOrdenacao": "asc",
+   "colunaOrdenacao": "autor",
+   "de": "2026",
+   "ate": "2026",
+   "colunasSelecionadas": "linkDetalhamento,ano,tipoEmenda,autor,numeroEmenda,possuiApoiadorSolicitante,localidadeDoGasto,funcao,subfuncao,programa,acao,planoOrcamentario,codigoEmenda,valorEmpenhado,valorLiquidado,valorPago,valorRestoInscrito,valorRestoCancelado,valorRestoPago",
+   "_": "1784935367305"
+  }
+ },
+ "despesas-favorecido": {
+  "pagina": "https://portaldatransparencia.gov.br/despesas/favorecido",
+  "endpoint": "https://portaldatransparencia.gov.br/despesas/favorecido/resultado",
+  "params": {
+   "paginacaoSimples": "true",
+   "tamanhoPagina": "10",
+   "offset": "0",
+   "direcaoOrdenacao": "desc",
+   "colunaOrdenacao": "valor",
+   "colunasSelecionadas": "data,documentoResumido,localizadorGasto,fase,especie,favorecido,ufFavorecido,valor,ug,uo,orgao,orgaoSuperior,grupo,elemento,modalidade,planoOrcamentario,autor,subTitulo,funcao,subfuncao,programa,acao",
+   "de": "23/07/2026",
+   "ate": "23/07/2026",
+   "faseDespesa": "1"
+  }
+ },
+ "servidores": {
+  "pagina": "https://portaldatransparencia.gov.br/servidores/consulta",
+  "endpoint": "https://portaldatransparencia.gov.br/servidores/consulta/resultado",
+  "params": {
+   "paginacaoSimples": "true",
+   "tamanhoPagina": "10",
+   "offset": "0",
+   "direcaoOrdenacao": "asc",
+   "colunaOrdenacao": "nome",
+   "colunasSelecionadas": "detalhar,tipo,cpf,nome,orgaoServidorLotacao,matricula,situacao,funcao,cargo,quantidade",
+   "t": "YtPfI5aUdhK2oJX9ednO"
+  }
+ }
+}

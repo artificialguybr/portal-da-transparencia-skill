@@ -1,0 +1,4 @@
+# Somente para o modo consulta (scripts/site.py).
+# O modo massa (scripts/pt.py) usa apenas a biblioteca padrao do Python.
+camoufox[geoip]>=0.4.0
+curl_cffi>=0.7.0
